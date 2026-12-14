@@ -8,12 +8,12 @@ Trelva Labs builds battle-tested, TypeScript-first commercial infrastructure kit
 
 ## Product Catalog
 
-| SKU | Product | What It Solves | Storefront |
+| Kit | Product | What It Solves | Storefront |
 | :--- | :--- | :--- | :--- |
 | **Hub** | **Trelva Labs Storefront & All-Access Pass** | Full catalog overview + 25% bundle savings across all studio kits | [trelvalabs.github.io](https://trelvalabs.github.io/) |
-| **SKU #1** | **MCP Monetize Kit** | Multi-tenant SHA-256 auth, atomic credit metering, rate limiting, audit logs, and Creem.io / Polar.sh billing webhooks for MCP servers | [trelvalabs.github.io/mcp/](https://trelvalabs.github.io/mcp/) |
+| **Kit 01** | **MCP Monetize Kit** | Multi-tenant SHA-256 auth, atomic credit metering, rate limiting, audit logs, and Creem.io / Polar.sh billing webhooks for MCP servers | [trelvalabs.github.io/mcp/](https://trelvalabs.github.io/mcp/) |
 | **Open-Core** | **mcp-kit-cli** | MIT open-source CLI (`github.com/trelvalabs/mcp-kit-cli`) to audit MCP tool schemas for DoS input bounds, CI/PR readiness &amp; SHA-256 key hygiene | [trelvalabs/mcp-kit-cli](https://github.com/trelvalabs/mcp-kit-cli) |
-| **SKU #2** | **Eval-Driven AI Harness** | Position-swap calibrated LLM-as-a-Judge (Rogan-Gladen + Bootstrap 95% CI), deterministic + trajectory assertions, and CI/PR cost & P95 latency gates | [trelvalabs.github.io/eval/](https://trelvalabs.github.io/eval/) |
+| **Kit 02** | **Eval-Driven AI Harness** | Position-swap calibrated LLM-as-a-Judge (Rogan-Gladen + Bootstrap 95% CI), deterministic + trajectory assertions, and CI/PR cost & P95 latency gates | [trelvalabs.github.io/eval/](https://trelvalabs.github.io/eval/) |
 
 ---
 
